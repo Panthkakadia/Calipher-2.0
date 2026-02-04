@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/calcipher-2.0/backend/common" isTestSource="false" packagePrefix="com.calcipher.common.model" />
+      <sourceFolder url="file://$MODULE_DIR$/calcipher-2.0/backend/strategies" isTestSource="false" packagePrefix="com.calcipher.strategy.bayesian" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
